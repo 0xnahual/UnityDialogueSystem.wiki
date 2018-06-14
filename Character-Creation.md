@@ -1,6 +1,6 @@
 # Character Creation
 
-## Creating the character
+### Creating the character
 
 It is really simple to create a character. To do it follow the following steps:
 
