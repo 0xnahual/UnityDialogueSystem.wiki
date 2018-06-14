@@ -1,0 +1,1 @@
+Aqui se pone como funciona la escena de ejemplo, y como fue implementada.
