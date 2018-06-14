@@ -8,7 +8,7 @@
 [Text Effects](https://github.com/ricgby/UnityDialogueSystem/wiki/Quick-Start)  
 [Dialogue Box](https://github.com/ricgby/UnityDialogueSystem/wiki/Quick-Start)
 ### Characters
-[Character Creation](https://github.com/ricgby/UnityDialogueSystem/wiki/Quick-Start)  
+[Character Creation](https://github.com/ricgby/UnityDialogueSystem/wiki/Character-Creation)  
 [Voice](https://github.com/ricgby/UnityDialogueSystem/wiki/Quick-Start)  
 [Expressions](https://github.com/ricgby/UnityDialogueSystem/wiki/Quick-Start)
 
