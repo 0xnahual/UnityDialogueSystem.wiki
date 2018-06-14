@@ -1,0 +1,1 @@
+Aqui se pone como empezar un dialogo nuevo.
