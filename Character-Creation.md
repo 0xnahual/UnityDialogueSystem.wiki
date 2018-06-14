@@ -16,5 +16,3 @@ In the inspector view, you will be prompted with a menu that looks like this:
 * **Expressions:** In this field, you specify how many expressions does the charater have, and load them one by one. If you want to know more read this -> [Expressions](www.google.com)
 * **Voice:** In this field, you drag a sound effect for your character.
 
-### Character in dialogue
-To see how the characters work within the dialogue read this -> [Dialogue](www.google.com)
